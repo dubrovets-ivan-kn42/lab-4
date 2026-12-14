@@ -1,0 +1,59 @@
+@use '../abstracts' as ab;
+
+.prep-facts {
+  @include ab.css-grid(2, ab.gap-step(4));
+
+  margin-bottom: ab.gap-step(8);
+
+  @include ab.from-bp(md) {
+    @include ab.css-grid(4, ab.gap-step(4));
+  }
+
+  &__cell {
+    @extend %surface-panel;
+
+    padding: ab.gap-step(4);
+  }
+
+  &__label {
+    font-size: ab.px-to-rem(13);
+    font-weight: 600;
+    color: var(--fc-text-muted);
+    margin-bottom: ab.gap-step(1);
+  }
+
+  &__val {
+    font-family: ab.$font-display;
+    font-size: ab.px-to-rem(20);
+    font-weight: 700;
+    color: var(--fc-text-main);
+  }
+}
+
+.macro-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--fc-surface-card);
+  border: ab.$stroke-thin solid var(--fc-border);
+  border-radius: ab.$radius-input;
+  overflow: hidden;
+
+  &__caption {
+    text-align: left;
+    font-size: ab.px-to-rem(14);
+    color: var(--fc-text-muted);
+    margin-bottom: ab.gap-step(3);
+  }
+
+  th,
+  td {
+    padding: ab.gap-step(3) ab.gap-step(4);
+    text-align: left;
+    border-bottom: ab.$stroke-thin solid var(--fc-border);
+  }
+
+  thead th {
+    background-color: var(--fc-surface-warm);
+    font-weight: 700;
+  }
+}

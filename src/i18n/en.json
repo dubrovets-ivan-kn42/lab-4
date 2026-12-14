@@ -1,0 +1,27 @@
+{
+  "menu": {
+    "home": "Home",
+    "recipes": "Recipes",
+    "details": "Recipe Details",
+    "create": "Create & Favorites",
+    "studioBtn": "AI Recipe Studio"
+  },
+  "hero": {
+    "eyebrow": "AI-Generated Recipes · Zero Food Waste",
+    "heading": "Turn Everyday Pantry Ingredients Into Memorable Meals",
+    "lead": "Enter ingredients in your fridge and discover nutrition-balanced dishes with exact prep times, macros, and step-by-step instructions.",
+    "searchLabel": "What is in your fridge?",
+    "searchPlaceholder": "e.g. salmon, lemon, quinoa, garlic...",
+    "cta": "Find Matching Recipes"
+  },
+  "catalog": {
+    "heading": "Explore AI-Crafted Recipes",
+    "sub": "Filter 36 seasonal recipes by ingredient, cuisine, dietary preference, and prep time.",
+    "apply": "Filter",
+    "clear": "Clear"
+  },
+  "composer": {
+    "heading": "Create or Save Custom Recipe",
+    "submit": "Publish Recipe"
+  }
+}

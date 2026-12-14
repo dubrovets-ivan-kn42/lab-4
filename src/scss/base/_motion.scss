@@ -1,0 +1,29 @@
+@use 'sass:map';
+@use '../abstracts' as ab;
+
+@keyframes rise-card {
+  from {
+    opacity: 0;
+    transform: translateY(0.625rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer-pulse {
+  0%,
+  100% {
+    opacity: 0.92;
+  }
+
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.is-entering {
+  animation: rise-card map.get(ab.$durations, slow) ab.$ease-editorial both;
+}

@@ -1,0 +1,72 @@
+@use 'sass:math';
+@use 'sass:map';
+@use 'tokens' as tk;
+@use 'helpers' as fn;
+
+@mixin from-bp($point) {
+  $min: map.get(tk.$bp-map, $point);
+
+  @if not $min {
+    @error "Unknown breakpoint `#{$point}` in $bp-map.";
+  }
+
+  @media (min-width: $min) {
+    @content;
+  }
+}
+
+@mixin page-shell($max: tk.$shell-max-width) {
+  width: 100%;
+  max-width: $max;
+  margin-inline: auto;
+  padding-inline: tk.$shell-pad-mobile;
+
+  @include from-bp(md) {
+    padding-inline: tk.$shell-pad-desktop;
+  }
+}
+
+@mixin flex-stack($dir: row, $main: flex-start, $cross: stretch, $gap: 0) {
+  display: flex;
+  flex-direction: $dir;
+  justify-content: $main;
+  align-items: $cross;
+  gap: $gap;
+}
+
+@mixin css-grid($cols: 1, $gap: fn.gap-step(4)) {
+  display: grid;
+  grid-template-columns: repeat($cols, minmax(0, 1fr));
+  gap: $gap;
+}
+
+@mixin type-scale($size, $lh: 1.5, $weight: 400) {
+  font-size: $size;
+  line-height: $lh;
+  font-weight: $weight;
+}
+
+@mixin focus-halo($clr: var(--fc-accent)) {
+  outline: tk.$stroke-focus solid $clr;
+  outline-offset: fn.px-to-rem(2);
+}
+
+@mixin animate-props($props...) {
+  transition-property: $props;
+  transition-duration: map.get(tk.$durations, normal);
+  transition-timing-function: tk.$ease-editorial;
+}
+
+@mixin flex-row($gutter: tk.$shell-pad-desktop) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $gutter;
+}
+
+@mixin flex-col($cols, $total: 12, $gutter: tk.$shell-pad-desktop) {
+  $width-pct: math.percentage(math.div($cols, $total));
+  $gap-share: math.div($total - $cols, $total) * $gutter;
+
+  flex: 0 0 calc(#{$width-pct} - #{$gap-share});
+  max-width: calc(#{$width-pct} - #{$gap-share});
+}

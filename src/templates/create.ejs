@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create &amp; Favorites | ForkCraft</title>
+  <meta name="description" content="Submit your custom pantry recipe or save your favorite AI-crafted dishes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-anchor" href="#main">Skip to content</a>
+
+  <%- include('partials/topbar', { activeNav }) %>
+
+  <main class="view-main" id="main">
+    <div class="section-box">
+      <header class="section-intro">
+        <h1 class="section-intro__title" data-i18n="composer.heading">Create or Save Custom Recipe</h1>
+        <p class="section-intro__lead">
+          Share a kitchen creation or save your own pantry recipe. Unsent form input is kept automatically in your browser.
+        </p>
+      </header>
+
+      <div class="composer-split">
+        <section class="composer-split__form" aria-labelledby="composer-form-heading">
+          <h2 class="sr-only" id="composer-form-heading">Recipe Submission Form</h2>
+
+          <form
+            class="chef-form"
+            action="http://localhost:3001/submissions"
+            method="post"
+            novalidate
+            data-chef-form
+          >
+            <fieldset class="chef-form__group">
+              <legend class="chef-form__legend">Dish Overview</legend>
+
+              <div class="chef-form__row">
+                <div class="field-group">
+                  <label class="field-group__label" for="dishTitle">Recipe Title *</label>
+                  <input
+                    class="field-group__control"
+                    id="dishTitle"
+                    name="dishTitle"
+                    type="text"
+                    required
+                    minlength="3"
+                    maxlength="70"
+                    autocomplete="off"
+                    placeholder="Mediterranean Chickpea Bowl"
+                    aria-describedby="dishTitle-err"
+                  >
+                  <p class="field-group__err" id="dishTitle-err" data-err-for="dishTitle"></p>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-group__label" for="authorEmail">Author Email *</label>
+                  <input
+                    class="field-group__control"
+                    id="authorEmail"
+                    name="authorEmail"
+                    type="email"
+                    required
+                    maxlength="80"
+                    autocomplete="email"
+                    placeholder="chef@example.com"
+                    aria-describedby="authorEmail-err"
+                  >
+                  <p class="field-group__err" id="authorEmail-err" data-err-for="authorEmail"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="chef-form__group">
+              <legend class="chef-form__legend">Timing, Cuisine &amp; Ingredients</legend>
+
+              <div class="chef-form__row">
+                <div class="field-group">
+                  <label class="field-group__label" for="prepMinutes">Prep Time in Minutes (5&ndash;180) *</label>
+                  <input
+                    class="field-group__control"
+                    id="prepMinutes"
+                    name="prepMinutes"
+                    type="number"
+                    required
+                    min="5"
+                    max="180"
+                    placeholder="25"
+                    aria-describedby="prepMinutes-err"
+                  >
+                  <p class="field-group__err" id="prepMinutes-err" data-err-for="prepMinutes"></p>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-group__label" for="sourceUrl">Inspiration or Photo URL *</label>
+                  <input
+                    class="field-group__control"
+                    id="sourceUrl"
+                    name="sourceUrl"
+                    type="url"
+                    required
+                    pattern="https://.+"
+                    maxlength="140"
+                    placeholder="https://images.example.com/dish.jpg"
+                    aria-describedby="sourceUrl-err"
+                  >
+                  <p class="field-group__err" id="sourceUrl-err" data-err-for="sourceUrl"></p>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-group__label" for="cuisineChoice">Cuisine Category *</label>
+                <select
+                  class="field-group__control"
+                  id="cuisineChoice"
+                  name="cuisineChoice"
+                  required
+                  aria-describedby="cuisineChoice-err"
+                >
+                  <option value="">Choose a cuisine...</option>
+                  <option value="mediterranean">Mediterranean</option>
+                  <option value="asian">Asian Fusion</option>
+                  <option value="italian">Italian</option>
+                  <option value="mexican">Mexican</option>
+                </select>
+                <p class="field-group__err" id="cuisineChoice-err" data-err-for="cuisineChoice"></p>
+              </div>
+
+              <div class="field-group">
+                <label class="field-group__label" for="ingredientsList">Ingredients &amp; Preparation Notes *</label>
+                <textarea
+                  class="field-group__control field-group__control--area"
+                  id="ingredientsList"
+                  name="ingredientsList"
+                  rows="4"
+                  required
+                  minlength="15"
+                  maxlength="600"
+                  placeholder="List main ingredients and key cooking temperatures..."
+                  aria-describedby="ingredientsList-err"
+                ></textarea>
+                <p class="field-group__err" id="ingredientsList-err" data-err-for="ingredientsList"></p>
+              </div>
+            </fieldset>
+
+            <div class="chef-form__foot">
+              <p class="chef-form__msg" role="status" aria-live="polite" data-form-msg></p>
+              <div class="chef-form__actions">
+                <button class="pill-btn pill-btn--ghost" type="reset">Discard Draft</button>
+                <button class="pill-btn pill-btn--primary" type="submit" data-i18n="composer.submit">Publish Recipe</button>
+              </div>
+            </div>
+          </form>
+        </section>
+
+        <aside class="pantry-box" aria-label="Saved favorites">
+          <span class="tag-pill tag-pill--warm">Saved Cookbook</span>
+          <h2 class="pantry-box__title">Your Kitchen Favorites</h2>
+          <p class="pantry-box__desc">
+            Tap the star button on any recipe card to boost its community score, or browse top-saved pantry bowls below.
+          </p>
+          <ul class="pantry-box__list">
+            <li><a class="pantry-box__link" href="recipe.html?id=1">Lemon Herb Baked Salmon (25 min)</a></li>
+            <li><a class="pantry-box__link" href="recipe.html?id=2">Sesame Ginger Tofu &amp; Greens (18 min)</a></li>
+            <li><a class="pantry-box__link" href="recipe.html?id=3">Roasted Tomato Ricotta Pasta (30 min)</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <%- include('partials/bottombar', { activeNav }) %>
+</body>
+</html>

@@ -1,0 +1,98 @@
+@use 'sass:map';
+@use '../abstracts' as ab;
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: map.get(ab.$layers, topbar);
+  background-color: var(--fc-surface-card);
+  border-bottom: ab.$stroke-thin solid var(--fc-border);
+
+  &__wrap {
+    @include ab.page-shell;
+    @include ab.flex-stack(row, space-between, center, ab.gap-step(4));
+
+    min-height: ab.$topbar-height-mobile;
+
+    @include ab.from-bp(md) {
+      min-height: ab.$topbar-height-desktop;
+    }
+  }
+
+  &__brand {
+    @include ab.flex-stack(row, flex-start, center, ab.gap-step(2));
+
+    text-decoration: none;
+
+    &:focus-visible {
+      @include ab.focus-halo;
+    }
+  }
+
+  &__emblem {
+    @include ab.flex-stack(row, center, center, 0);
+
+    width: ab.px-to-rem(36);
+    height: ab.px-to-rem(36);
+    border-radius: ab.$radius-pill;
+    background-color: var(--fc-accent);
+    color: var(--fc-text-inverse);
+    font-family: ab.$font-display;
+    font-weight: 700;
+  }
+
+  &__wordmark {
+    font-family: ab.$font-display;
+    font-size: ab.px-to-rem(20);
+    font-weight: 700;
+  }
+
+  &__cta {
+    display: none;
+
+    @include ab.from-bp(md) {
+      display: inline-flex;
+    }
+  }
+}
+
+.pill-nav {
+  display: none;
+
+  @include ab.from-bp(md) {
+    display: block;
+    padding: ab.gap-step(1);
+    border-radius: ab.$radius-pill;
+    background-color: var(--fc-surface-page);
+    border: ab.$stroke-thin solid var(--fc-border);
+  }
+
+  &__list {
+    @include ab.flex-stack(row, center, center, ab.gap-step(1));
+  }
+
+  &__link {
+    display: inline-block;
+    padding: ab.gap-step(2) ab.gap-step(4);
+    border-radius: ab.$radius-pill;
+    font-size: ab.px-to-rem(14);
+    font-weight: 600;
+    color: var(--fc-text-muted);
+    text-decoration: none;
+
+    @include ab.animate-props(background-color, color);
+
+    &:hover {
+      color: var(--fc-text-main);
+    }
+
+    &:focus-visible {
+      @include ab.focus-halo;
+    }
+
+    &[aria-current='page'] {
+      background-color: var(--fc-surface-warm);
+      color: var(--fc-accent);
+    }
+  }
+}

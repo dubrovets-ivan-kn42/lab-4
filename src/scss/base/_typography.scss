@@ -1,0 +1,41 @@
+@use '../abstracts' as ab;
+
+h1,
+h2,
+h3 {
+  font-family: ab.$font-display;
+  color: var(--fc-text-main);
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  @include ab.type-scale(ab.px-to-rem(30), 1.18, 700);
+
+  @include ab.from-bp(md) {
+    font-size: ab.px-to-rem(42);
+  }
+}
+
+h2 {
+  @include ab.type-scale(ab.px-to-rem(22), 1.25, 700);
+
+  @include ab.from-bp(md) {
+    font-size: ab.px-to-rem(28);
+  }
+}
+
+h3 {
+  @include ab.type-scale(ab.px-to-rem(18), 1.32, 600);
+
+  @include ab.from-bp(md) {
+    font-size: ab.px-to-rem(20);
+  }
+}
+
+p,
+li,
+td,
+th,
+dd {
+  @include ab.type-scale(ab.px-to-rem(16), 1.55, 400);
+}

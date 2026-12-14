@@ -1,0 +1,98 @@
+@use '../abstracts' as ab;
+
+.crumb-trail {
+  margin-bottom: ab.gap-step(5);
+
+  &__back {
+    display: inline-flex;
+    align-items: center;
+    gap: ab.gap-step(2);
+    font-size: ab.px-to-rem(14);
+    font-weight: 600;
+    color: var(--fc-accent);
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+
+    &:focus-visible {
+      @include ab.focus-halo;
+    }
+  }
+}
+
+.recipe-article {
+  &__head {
+    max-width: ab.px-to-rem(820);
+    margin-bottom: ab.gap-step(6);
+  }
+
+  &__tags {
+    @include ab.flex-stack(row, flex-start, center, ab.gap-step(2));
+
+    flex-wrap: wrap;
+    margin-bottom: ab.gap-step(3);
+  }
+
+  &__title {
+    margin-bottom: ab.gap-step(3);
+  }
+
+  &__summary {
+    color: var(--fc-text-muted);
+    font-size: ab.px-to-rem(17);
+  }
+}
+
+.culinary-split {
+  @include ab.css-grid(1, ab.gap-step(6));
+
+  @include ab.from-bp(lg) {
+    grid-template-columns: 4fr 8fr;
+    align-items: start;
+  }
+}
+
+.ingredients-box {
+  @extend %surface-panel;
+
+  padding: ab.gap-step(6);
+
+  &__title {
+    margin-bottom: ab.gap-step(4);
+  }
+
+  &__list {
+    @include ab.flex-stack(column, flex-start, stretch, ab.gap-step(2));
+
+    margin-bottom: ab.gap-step(6);
+    padding-left: ab.gap-step(5);
+    list-style: disc;
+  }
+
+  &__cta {
+    width: 100%;
+  }
+}
+
+.steps-sheet {
+  @include ab.flex-stack(column, flex-start, stretch, ab.gap-step(6));
+
+  &__block {
+    @extend %surface-panel;
+
+    padding: ab.gap-step(6);
+  }
+
+  &__h2 {
+    margin-bottom: ab.gap-step(4);
+  }
+
+  &__list {
+    @include ab.flex-stack(column, flex-start, stretch, ab.gap-step(3));
+
+    padding-left: ab.gap-step(5);
+    list-style: decimal;
+  }
+}

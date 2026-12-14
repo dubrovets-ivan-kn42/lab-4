@@ -1,0 +1,25 @@
+@media print {
+  body {
+    padding-bottom: 0;
+    color: black;
+    background: white;
+  }
+
+  .topbar,
+  .site-foot,
+  .mobile-tabs,
+  .ribbon-panel,
+  .stepper,
+  .pantry-hero__bar,
+  .ingredients-box__cta {
+    display: none !important;
+  }
+
+  .dish-card,
+  .recipe-article,
+  .ingredients-box,
+  .steps-sheet__block {
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+}

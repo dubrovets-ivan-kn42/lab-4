@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ForkCraft - Smart Pantry &amp; Recipe Finder</title>
+  <meta name="description" content="Turn everyday fridge ingredients into nutrition-balanced recipes with prep times, macros, and step-by-step instructions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-anchor" href="#main">Skip to content</a>
+
+  <%- include('partials/topbar', { activeNav }) %>
+
+  <main class="view-main" id="main">
+    <section class="pantry-hero" aria-labelledby="pantry-hero-title">
+      <div class="pantry-hero__wrap">
+        <div class="pantry-hero__sheet">
+          <p class="tag-pill tag-pill--warm" data-i18n="hero.eyebrow">AI-Generated Recipes &middot; Zero Food Waste</p>
+          <h1 class="pantry-hero__title" id="pantry-hero-title" data-i18n="hero.heading">
+            Turn Everyday Pantry Ingredients Into Memorable Meals
+          </h1>
+          <p class="pantry-hero__lead" data-i18n="hero.lead">
+            Enter ingredients in your fridge and discover nutrition-balanced dishes with exact prep times, macros, and step-by-step instructions.
+          </p>
+
+          <form class="pantry-hero__bar" action="recipes.html" method="get">
+            <div class="field-group pantry-hero__field">
+              <label class="field-group__label" for="home-q" data-i18n="hero.searchLabel">What is in your fridge?</label>
+              <input
+                class="field-group__control"
+                id="home-q"
+                name="q"
+                type="search"
+                placeholder="e.g. salmon, lemon, quinoa, garlic..."
+                data-i18n-placeholder="hero.searchPlaceholder"
+              >
+            </div>
+            <button class="pill-btn pill-btn--primary" type="submit" data-i18n="hero.cta">Find Matching Recipes</button>
+          </form>
+
+          <ul class="pantry-hero__chips">
+            <li><a class="tag-pill" href="recipes.html?cuisine=mediterranean">Mediterranean</a></li>
+            <li><a class="tag-pill" href="recipes.html?diet=high-protein">High Protein</a></li>
+            <li><a class="tag-pill" href="recipes.html?diet=vegetarian">Plant-Based</a></li>
+            <li><a class="tag-pill" href="recipes.html?sort=prepMinutes:asc">Quick Dinners</a></li>
+          </ul>
+
+          <picture class="pantry-hero__art">
+            <source media="(min-width: 768px)" type="image/webp" srcset="media/kitchen-wide.webp">
+            <source media="(min-width: 768px)" srcset="media/kitchen-wide.jpg">
+            <source type="image/webp" srcset="media/kitchen-mobile.webp">
+            <img
+              class="pantry-hero__img"
+              src="media/kitchen-mobile.jpg"
+              width="720"
+              height="420"
+              alt="Seasonal ingredients arranged alongside AI macro-balanced meal cards"
+              loading="eager"
+            >
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="showcase" aria-labelledby="showcase-heading">
+      <div class="showcase__wrap">
+        <div class="showcase__head">
+          <h2 class="showcase__title" id="showcase-heading">Trending Pantry Creations Today</h2>
+          <a class="pill-btn pill-btn--secondary" href="recipes.html">Browse All 36 Recipes</a>
+        </div>
+
+        <ul class="dish-grid" data-home-dishes>
+          <%- include('partials/dish-card', {
+            dish: {
+              id: 1,
+              title: 'Lemon Herb Baked Salmon & Quinoa',
+              cuisineLabel: 'MEDITERRANEAN',
+              dietLabel: 'HIGH PROTEIN',
+              prepMinutes: 25,
+              calories: 460,
+              stars: 128,
+              summary: 'Oven-roasted Atlantic salmon glazed with garlic, olive oil, and fresh dill over fluffy quinoa.',
+              createdAt: '2026-11-05',
+              dateFormatted: 'Nov 5, 2026',
+              photo: 'media/dish-mediterranean',
+              url: 'recipe.html?id=1'
+            }
+          }) %>
+          <%- include('partials/dish-card', {
+            dish: {
+              id: 2,
+              title: 'Sesame Ginger Tofu & Crisp Greens',
+              cuisineLabel: 'ASIAN',
+              dietLabel: 'VEGETARIAN',
+              prepMinutes: 18,
+              calories: 390,
+              stars: 94,
+              summary: 'Golden pan-seared tofu tossed in toasted sesame glaze with bok choy and jasmine rice.',
+              createdAt: '2026-11-07',
+              dateFormatted: 'Nov 7, 2026',
+              photo: 'media/dish-asian',
+              url: 'recipe.html?id=2'
+            }
+          }) %>
+          <%- include('partials/dish-card', {
+            dish: {
+              id: 3,
+              title: 'Roasted Tomato & Basil Ricotta Pasta',
+              cuisineLabel: 'ITALIAN',
+              dietLabel: 'BALANCED',
+              prepMinutes: 30,
+              calories: 510,
+              stars: 162,
+              summary: 'Blistered cherry tomatoes, creamy whipped ricotta, and sweet basil folded into rigatoni.',
+              createdAt: '2026-11-09',
+              dateFormatted: 'Nov 9, 2026',
+              photo: 'media/dish-italian',
+              url: 'recipe.html?id=3'
+            }
+          }) %>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <%- include('partials/bottombar', { activeNav }) %>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<li class="dish-grid__col">
+  <article class="dish-card is-entering" data-dish-id="<%= dish.id %>">
+    <div class="dish-card__media">
+      <picture>
+        <source
+          type="image/webp"
+          srcset="<%= dish.photo %>-640.webp 640w, <%= dish.photo %>-1280.webp 1280w, <%= dish.photo %>-1920.webp 1920w"
+          sizes="(min-width: 1280px) 380px, (min-width: 768px) 45vw, 100vw"
+        >
+        <img
+          class="dish-card__img"
+          src="<%= dish.photo %>-640.jpg"
+          srcset="<%= dish.photo %>-640.jpg 640w, <%= dish.photo %>-1280.jpg 1280w, <%= dish.photo %>-1920.jpg 1920w"
+          sizes="(min-width: 1280px) 380px, (min-width: 768px) 45vw, 100vw"
+          width="640"
+          height="360"
+          alt=""
+          loading="lazy"
+        >
+      </picture>
+      <span class="tag-pill dish-card__float"><%= dish.prepMinutes %> min &middot; <%= dish.calories %> kcal</span>
+    </div>
+
+    <div class="dish-card__body">
+      <p class="dish-card__eyebrow"><%= dish.cuisineLabel %> &middot; <%= dish.dietLabel %></p>
+
+      <h3 class="dish-card__title">
+        <a class="dish-card__link" href="<%= dish.url %>"><%= dish.title %></a>
+      </h3>
+
+      <p class="dish-card__desc"><%= dish.summary %></p>
+
+      <p class="dish-card__stamp">
+        Published <time datetime="<%= dish.createdAt %>"><%= dish.dateFormatted %></time>
+      </p>
+
+      <div class="dish-card__bar">
+        <button
+          class="dish-card__star"
+          type="button"
+          data-action="star"
+          data-stars="<%= dish.stars %>"
+          aria-label="Mark <%= dish.title %> as helpful"
+        >&#9733; <%= dish.stars %></button>
+        <a class="pill-btn pill-btn--secondary" href="<%= dish.url %>">Open Recipe</a>
+      </div>
+    </div>
+  </article>
+</li>

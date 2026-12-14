@@ -1,0 +1,95 @@
+@use 'sass:map';
+@use '../abstracts' as ab;
+
+.site-foot {
+  background-color: var(--fc-surface-card);
+  border-top: ab.$stroke-thin solid var(--fc-border);
+  padding-block: ab.gap-step(8);
+
+  &__wrap {
+    @include ab.page-shell;
+    @include ab.flex-stack(column, space-between, flex-start, ab.gap-step(4));
+
+    @include ab.from-bp(md) {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+
+  &__heading {
+    font-family: ab.$font-display;
+    font-weight: 700;
+    margin-bottom: ab.gap-step(1);
+  }
+
+  &__note {
+    font-size: ab.px-to-rem(14);
+    color: var(--fc-text-muted);
+  }
+
+  &__menu {
+    @include ab.flex-stack(row, flex-start, center, ab.gap-step(4));
+
+    flex-wrap: wrap;
+  }
+
+  &__link {
+    font-size: ab.px-to-rem(14);
+    font-weight: 600;
+    color: var(--fc-text-muted);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--fc-accent);
+    }
+
+    &:focus-visible {
+      @include ab.focus-halo;
+    }
+  }
+}
+
+.mobile-tabs {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: map.get(ab.$layers, tabbar);
+  height: ab.$mobile-tabbar-height;
+  background-color: var(--fc-surface-card);
+  border-top: ab.$stroke-thin solid var(--fc-border);
+  box-shadow: ab.$shadow-tabbar;
+
+  @include ab.from-bp(md) {
+    display: none;
+  }
+
+  &__list {
+    @include ab.css-grid(4, 0);
+
+    height: 100%;
+  }
+
+  &__slot {
+    display: flex;
+  }
+
+  &__tab {
+    @include ab.flex-stack(row, center, center, 0);
+
+    width: 100%;
+    font-size: ab.px-to-rem(13);
+    font-weight: 600;
+    color: var(--fc-text-muted);
+    text-decoration: none;
+
+    &:focus-visible {
+      @include ab.focus-halo;
+    }
+
+    &[aria-current='page'] {
+      color: var(--fc-accent);
+      background-color: var(--fc-surface-warm);
+    }
+  }
+}

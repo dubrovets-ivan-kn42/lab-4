@@ -1,0 +1,50 @@
+@use '../abstracts' as ab;
+
+.field-group {
+  @include ab.flex-stack(column, flex-start, stretch, ab.gap-step(2));
+
+  &__label {
+    font-size: ab.px-to-rem(14);
+    font-weight: 600;
+    color: var(--fc-text-main);
+  }
+
+  &__control {
+    width: 100%;
+    min-height: ab.px-to-rem(44);
+    padding: ab.gap-step(2) ab.gap-step(3);
+    border: ab.$stroke-thin solid var(--fc-border);
+    border-radius: ab.$radius-input;
+    background-color: var(--fc-surface-card);
+    color: var(--fc-text-main);
+    font-size: ab.px-to-rem(15);
+
+    @include ab.animate-props(border-color, box-shadow);
+
+    &::placeholder {
+      color: var(--fc-text-muted);
+    }
+
+    &:focus-visible {
+      border-color: var(--fc-accent);
+
+      @include ab.focus-halo;
+    }
+
+    &[aria-invalid='true'] {
+      border-color: var(--fc-danger);
+    }
+  }
+
+  &__control--area {
+    min-height: ab.px-to-rem(116);
+    resize: vertical;
+  }
+
+  &__err {
+    min-height: ab.px-to-rem(18);
+    font-size: ab.px-to-rem(13);
+    font-weight: 600;
+    color: var(--fc-danger);
+  }
+}

@@ -1,0 +1,48 @@
+@use '../abstracts' as ab;
+
+.ribbon-panel {
+  @extend %surface-panel;
+
+  padding: ab.gap-step(5);
+  margin-bottom: ab.gap-step(8);
+}
+
+.filter-ribbon {
+  @include ab.css-grid(1, ab.gap-step(4));
+
+  @include ab.from-bp(md) {
+    @include ab.css-grid(2, ab.gap-step(4));
+  }
+
+  @include ab.from-bp(lg) {
+    grid-template-columns: 2fr 1fr 1fr 1fr auto;
+    align-items: end;
+  }
+
+  &__btns {
+    @include ab.flex-stack(row, flex-start, center, ab.gap-step(2));
+  }
+}
+
+.board-area {
+  &__bar {
+    @include ab.flex-stack(column, space-between, flex-start, ab.gap-step(2));
+
+    margin-bottom: ab.gap-step(5);
+
+    @include ab.from-bp(md) {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+
+  &__live {
+    font-size: ab.px-to-rem(14);
+    font-weight: 600;
+    color: var(--fc-text-muted);
+  }
+}
+
+.spa-sheet {
+  margin-top: ab.gap-step(4);
+}

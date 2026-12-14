@@ -1,0 +1,23 @@
+@use '../abstracts' as ab;
+
+.tag-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: ab.gap-step(1);
+  padding: ab.gap-step(1) ab.gap-step(3);
+  border-radius: ab.$radius-pill;
+  background-color: var(--fc-surface-herb);
+  color: var(--fc-herb);
+  font-size: ab.px-to-rem(13);
+  font-weight: 600;
+  text-decoration: none;
+
+  &--warm {
+    background-color: var(--fc-surface-warm);
+    color: var(--fc-accent);
+  }
+
+  &:focus-visible {
+    @include ab.focus-halo;
+  }
+}

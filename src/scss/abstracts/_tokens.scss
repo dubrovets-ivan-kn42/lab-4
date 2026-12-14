@@ -1,0 +1,70 @@
+// Palette
+$fc-bg-linen: #faf7f2;
+$fc-bg-ivory: #fff;
+$fc-bg-apricot: #fff1eb;
+$fc-bg-herb: #e6f4f1;
+$fc-ink-espresso: #1c1917;
+$fc-ink-stone: #57534e;
+$fc-ink-on-accent: #fff;
+$fc-terracotta: #c2410c;
+$fc-terracotta-deep: #9a3412;
+$fc-herb-green: #0f766e;
+$fc-crimson-err: #b91c1c;
+$fc-sand-border: #e7e0d6;
+
+// Fonts
+$font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+$font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+// Spacing
+$unit-px: 16;
+$space-scale: (
+  0: 0,
+  1: 0.25rem,
+  2: 0.5rem,
+  3: 0.75rem,
+  4: 1rem,
+  5: 1.25rem,
+  6: 1.5rem,
+  8: 2rem,
+  10: 2.5rem,
+  12: 3rem,
+  16: 4rem,
+);
+
+// Layout
+$shell-max-width: 77.5rem;
+$shell-pad-mobile: 1rem;
+$shell-pad-desktop: 1.5rem;
+$mobile-tabbar-height: 3.5rem;
+$topbar-height-mobile: 4rem;
+$topbar-height-desktop: 4.75rem;
+$bp-map: (
+  sm: 22.5rem,
+  md: 48rem,
+  lg: 80rem,
+);
+
+// Borders & shadows
+$radius-input: 0.75rem;
+$radius-card: 1.125rem;
+$radius-sheet: 1.5rem;
+$radius-pill: 62.4375rem;
+$stroke-thin: 1px;
+$stroke-focus: 2px;
+$shadow-warm-sm: 0 6px 20px rgb(28 25 23 / 6%);
+$shadow-warm-md: 0 14px 34px rgb(28 25 23 / 10%);
+$shadow-tabbar: 0 -4px 18px rgb(28 25 23 / 8%);
+
+// Timing & z-index
+$ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+$durations: (
+  fast: 150ms,
+  normal: 240ms,
+  slow: 360ms,
+);
+$layers: (
+  topbar: 30,
+  tabbar: 40,
+  skip: 60,
+);

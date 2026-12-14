@@ -1,0 +1,108 @@
+@use '../abstracts' as ab;
+
+.composer-split {
+  @include ab.css-grid(1, ab.gap-step(6));
+
+  @include ab.from-bp(lg) {
+    grid-template-columns: 7fr 5fr;
+    align-items: start;
+  }
+}
+
+.chef-form {
+  @extend %surface-panel;
+  @include ab.flex-stack(column, flex-start, stretch, ab.gap-step(6));
+
+  padding: ab.gap-step(6);
+
+  &__group {
+    @include ab.flex-stack(column, flex-start, stretch, ab.gap-step(4));
+
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  &__legend {
+    padding: 0;
+    margin-bottom: ab.gap-step(3);
+    font-family: ab.$font-display;
+    font-size: ab.px-to-rem(20);
+    font-weight: 700;
+  }
+
+  &__row {
+    @include ab.css-grid(1, ab.gap-step(4));
+
+    @include ab.from-bp(md) {
+      @include ab.css-grid(2, ab.gap-step(4));
+    }
+  }
+
+  &__foot {
+    @include ab.flex-stack(column, space-between, stretch, ab.gap-step(3));
+
+    padding-top: ab.gap-step(4);
+    border-top: ab.$stroke-thin solid var(--fc-border);
+
+    @include ab.from-bp(md) {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+
+  &__msg {
+    font-size: ab.px-to-rem(14);
+    font-weight: 600;
+    color: var(--fc-herb);
+  }
+
+  &__msg--err {
+    color: var(--fc-danger);
+  }
+
+  &__actions {
+    @include ab.flex-stack(row, flex-end, center, ab.gap-step(3));
+
+    flex-wrap: wrap;
+  }
+}
+
+.pantry-box {
+  @extend %surface-panel;
+  @include ab.flex-stack(column, flex-start, flex-start, ab.gap-step(3));
+
+  padding: ab.gap-step(6);
+
+  &__desc {
+    color: var(--fc-text-muted);
+  }
+
+  &__list {
+    @include ab.flex-stack(column, flex-start, stretch, ab.gap-step(2));
+
+    width: 100%;
+    margin-top: ab.gap-step(2);
+  }
+
+  &__link {
+    display: block;
+    padding: ab.gap-step(3) ab.gap-step(4);
+    border-radius: ab.$radius-input;
+    background-color: var(--fc-surface-page);
+    border: ab.$stroke-thin solid var(--fc-border);
+    font-weight: 600;
+    text-decoration: none;
+
+    @include ab.animate-props(border-color, color);
+
+    &:hover {
+      border-color: var(--fc-accent);
+      color: var(--fc-accent);
+    }
+
+    &:focus-visible {
+      @include ab.focus-halo;
+    }
+  }
+}

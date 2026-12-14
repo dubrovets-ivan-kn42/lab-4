@@ -1,0 +1,42 @@
+@use '../abstracts' as ab;
+
+.stepper {
+  @include ab.flex-stack(row, center, center, ab.gap-step(2));
+
+  flex-wrap: wrap;
+  margin-top: ab.gap-step(8);
+
+  &__btn {
+    @extend %pill-interactive;
+
+    min-width: ab.px-to-rem(42);
+    min-height: ab.px-to-rem(42);
+    padding-inline: ab.gap-step(3);
+    border: ab.$stroke-thin solid var(--fc-border);
+    background-color: var(--fc-surface-card);
+    color: var(--fc-text-main);
+    font-size: ab.px-to-rem(14);
+
+    @include ab.animate-props(background-color, border-color, color);
+
+    &:hover:not(:disabled) {
+      border-color: var(--fc-accent);
+      color: var(--fc-accent);
+    }
+
+    &:focus-visible {
+      @include ab.focus-halo;
+    }
+
+    &:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    &[aria-current='page'] {
+      background-color: var(--fc-accent);
+      border-color: var(--fc-accent);
+      color: var(--fc-text-inverse);
+    }
+  }
+}

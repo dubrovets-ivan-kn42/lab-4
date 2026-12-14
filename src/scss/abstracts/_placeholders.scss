@@ -1,0 +1,19 @@
+@use 'tokens' as tk;
+
+%surface-panel {
+  background-color: var(--fc-surface-card);
+  border: tk.$stroke-thin solid var(--fc-border);
+  border-radius: tk.$radius-card;
+  box-shadow: tk.$shadow-warm-sm;
+}
+
+%pill-interactive {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: tk.$radius-pill;
+  font-family: tk.$font-body;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}

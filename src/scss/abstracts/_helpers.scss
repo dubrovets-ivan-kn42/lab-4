@@ -1,0 +1,26 @@
+@use 'sass:math';
+@use 'sass:map';
+@use 'sass:color';
+@use 'tokens' as tk;
+
+@function px-to-rem($px) {
+  @return math.div($px, tk.$unit-px) * 1rem;
+}
+
+@function gap-step($key) {
+  $found: map.get(tk.$space-scale, $key);
+
+  @if not $found {
+    @error "Unknown spacing step `#{$key}` in $space-scale.";
+  }
+
+  @return $found;
+}
+
+@function tint-color($clr, $weight) {
+  @return color.mix(#fff, $clr, $weight);
+}
+
+@function shade-color($clr, $weight) {
+  @return color.mix(#000, $clr, $weight);
+}

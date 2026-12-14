@@ -1,0 +1,70 @@
+@use 'sass:map';
+@use '../abstracts' as ab;
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: ab.$mobile-tabbar-height;
+  font-family: ab.$font-body;
+  color: var(--fc-text-main);
+  background-color: var(--fc-surface-page);
+  overflow-x: hidden;
+
+  @include ab.from-bp(md) {
+    padding-bottom: 0;
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+dl,
+dd,
+figure {
+  margin-block: 0;
+}
+
+ul,
+ol {
+  padding-left: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+}
+
+.skip-anchor {
+  position: absolute;
+  top: -8rem;
+  left: ab.gap-step(4);
+  z-index: map.get(ab.$layers, skip);
+  padding: ab.gap-step(2) ab.gap-step(4);
+  border-radius: ab.$radius-pill;
+  background-color: var(--fc-accent);
+  color: var(--fc-text-inverse);
+  font-weight: 600;
+  text-decoration: none;
+
+  &:focus-visible {
+    top: ab.gap-step(3);
+
+    @include ab.focus-halo(var(--fc-text-main));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

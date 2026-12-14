@@ -1,0 +1,16 @@
+@use '../abstracts' as ab;
+
+:root {
+  --fc-surface-page: #{ab.$fc-bg-linen};
+  --fc-surface-card: #{ab.$fc-bg-ivory};
+  --fc-surface-warm: #{ab.$fc-bg-apricot};
+  --fc-surface-herb: #{ab.$fc-bg-herb};
+  --fc-text-main: #{ab.$fc-ink-espresso};
+  --fc-text-muted: #{ab.$fc-ink-stone};
+  --fc-text-inverse: #{ab.$fc-ink-on-accent};
+  --fc-accent: #{ab.$fc-terracotta};
+  --fc-accent-hover: #{ab.$fc-terracotta-deep};
+  --fc-herb: #{ab.$fc-herb-green};
+  --fc-danger: #{ab.$fc-crimson-err};
+  --fc-border: #{ab.$fc-sand-border};
+}

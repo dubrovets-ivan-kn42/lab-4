@@ -1,0 +1,97 @@
+@use '../abstracts' as ab;
+
+.pantry-hero {
+  padding-block: ab.gap-step(6) ab.gap-step(8);
+
+  @include ab.from-bp(md) {
+    padding-block: ab.gap-step(10) ab.gap-step(12);
+  }
+
+  &__wrap {
+    @include ab.page-shell;
+  }
+
+  &__sheet {
+    @extend %surface-panel;
+    @include ab.flex-stack(column, flex-start, center, ab.gap-step(5));
+
+    padding: ab.gap-step(6) ab.gap-step(4);
+    border-radius: ab.$radius-sheet;
+    text-align: center;
+
+    @include ab.from-bp(md) {
+      padding: ab.gap-step(10) ab.gap-step(8);
+    }
+  }
+
+  &__title {
+    max-width: ab.px-to-rem(760);
+  }
+
+  &__lead {
+    max-width: ab.px-to-rem(640);
+    color: var(--fc-text-muted);
+  }
+
+  &__bar {
+    @include ab.flex-stack(column, center, stretch, ab.gap-step(3));
+
+    width: 100%;
+    max-width: ab.px-to-rem(680);
+    text-align: left;
+
+    @include ab.from-bp(md) {
+      flex-direction: row;
+      align-items: flex-end;
+    }
+  }
+
+  &__field {
+    flex: 1 1 auto;
+  }
+
+  &__chips {
+    @include ab.flex-stack(row, center, center, ab.gap-step(2));
+
+    flex-wrap: wrap;
+  }
+
+  &__art {
+    width: 100%;
+    max-width: ab.px-to-rem(920);
+    margin-top: ab.gap-step(2);
+    border-radius: ab.$radius-card;
+    overflow: hidden;
+    border: ab.$stroke-thin solid var(--fc-border);
+  }
+
+  &__img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+}
+
+.showcase {
+  padding-bottom: ab.gap-step(12);
+
+  @include ab.from-bp(md) {
+    padding-bottom: ab.gap-step(16);
+  }
+
+  &__wrap {
+    @include ab.page-shell;
+  }
+
+  &__head {
+    @include ab.flex-stack(column, space-between, flex-start, ab.gap-step(3));
+
+    margin-bottom: ab.gap-step(6);
+
+    @include ab.from-bp(md) {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+}

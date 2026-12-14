@@ -1,0 +1,1365 @@
+{
+  "cuisines": [
+    {
+      "id": 1,
+      "slug": "mediterranean",
+      "name": "Mediterranean",
+      "region": "Southern Europe & Levant"
+    },
+    {
+      "id": 2,
+      "slug": "asian",
+      "name": "Asian Fusion",
+      "region": "East & Southeast Asia"
+    },
+    {
+      "id": 3,
+      "slug": "italian",
+      "name": "Italian",
+      "region": "Regional Italy"
+    },
+    {
+      "id": 4,
+      "slug": "mexican",
+      "name": "Mexican",
+      "region": "Central & Oaxaca Kitchen"
+    }
+  ],
+  "recipes": [
+    {
+      "id": 1,
+      "title": "Lemon Herb Baked Salmon & Quinoa",
+      "cuisineId": 1,
+      "cuisineSlug": "mediterranean",
+      "cuisineLabel": "MEDITERRANEAN",
+      "diet": "high-protein",
+      "dietLabel": "HIGH PROTEIN",
+      "prepMinutes": 25,
+      "calories": 460,
+      "servings": 2,
+      "stars": 128,
+      "summary": "Oven-roasted Atlantic salmon glazed with garlic, olive oil, and fresh dill over fluffy quinoa.",
+      "createdAt": "2026-11-01",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 36,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 2,
+      "title": "Sesame Ginger Tofu & Crisp Greens",
+      "cuisineId": 2,
+      "cuisineSlug": "asian",
+      "cuisineLabel": "ASIAN",
+      "diet": "vegetarian",
+      "dietLabel": "VEGETARIAN",
+      "prepMinutes": 18,
+      "calories": 390,
+      "servings": 3,
+      "stars": 97,
+      "summary": "Golden pan-seared tofu tossed in toasted sesame glaze with bok choy and jasmine rice.",
+      "createdAt": "2026-11-02",
+      "photo": "media/dish-asian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 3,
+      "title": "Roasted Tomato & Basil Ricotta Pasta",
+      "cuisineId": 3,
+      "cuisineSlug": "italian",
+      "cuisineLabel": "ITALIAN",
+      "diet": "balanced",
+      "dietLabel": "BALANCED",
+      "prepMinutes": 30,
+      "calories": 510,
+      "servings": 4,
+      "stars": 168,
+      "summary": "Blistered cherry tomatoes, creamy whipped ricotta, and sweet basil folded into rigatoni.",
+      "createdAt": "2026-11-03",
+      "photo": "media/dish-italian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 4,
+      "title": "Charred Corn & Black Bean Lime Bowl",
+      "cuisineId": 4,
+      "cuisineSlug": "mexican",
+      "cuisineLabel": "MEXICAN",
+      "diet": "vegetarian",
+      "dietLabel": "VEGETARIAN",
+      "prepMinutes": 20,
+      "calories": 430,
+      "servings": 2,
+      "stars": 121,
+      "summary": "Smoky skillet corn, black beans, avocado crema, and pickled red onion over cilantro rice.",
+      "createdAt": "2026-11-04",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 5,
+      "title": "Garlic Zaatar Chickpea & Halloumi Skillet",
+      "cuisineId": 1,
+      "cuisineSlug": "mediterranean",
+      "cuisineLabel": "MEDITERRANEAN",
+      "diet": "vegetarian",
+      "dietLabel": "VEGETARIAN",
+      "prepMinutes": 22,
+      "calories": 445,
+      "servings": 3,
+      "stars": 101,
+      "summary": "Crisp seared halloumi cubes simmered with spiced chickpeas, spinach, and lemon zest.",
+      "createdAt": "2026-11-05",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 6,
+      "title": "Miso Glazed Cod & Edamame Rice",
+      "cuisineId": 2,
+      "cuisineSlug": "asian",
+      "cuisineLabel": "ASIAN",
+      "diet": "high-protein",
+      "dietLabel": "HIGH PROTEIN",
+      "prepMinutes": 24,
+      "calories": 415,
+      "servings": 4,
+      "stars": 141,
+      "summary": "Broiled white cod brushed with sweet white miso alongside steamed edamame and scallions.",
+      "createdAt": "2026-11-06",
+      "photo": "media/dish-asian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 36,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 7,
+      "title": "Tuscan White Bean & Rosemary Farro",
+      "cuisineId": 3,
+      "cuisineSlug": "italian",
+      "cuisineLabel": "ITALIAN",
+      "diet": "balanced",
+      "dietLabel": "BALANCED",
+      "prepMinutes": 28,
+      "calories": 420,
+      "servings": 2,
+      "stars": 80,
+      "summary": "Nutty farro simmered with cannellini beans, sun-dried tomatoes, garlic, and baby kale.",
+      "createdAt": "2026-11-07",
+      "photo": "media/dish-italian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 8,
+      "title": "Chipotle Lime Chicken & Quinoa Fajitas",
+      "cuisineId": 4,
+      "cuisineSlug": "mexican",
+      "cuisineLabel": "MEXICAN",
+      "diet": "high-protein",
+      "dietLabel": "HIGH PROTEIN",
+      "prepMinutes": 26,
+      "calories": 485,
+      "servings": 3,
+      "stars": 160,
+      "summary": "Sheet-pan chipotle chicken strips with sweet bell peppers, lime juice, and warm quinoa.",
+      "createdAt": "2026-11-08",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 36,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 9,
+      "title": "Greek Yogurt Harissa Roasted Cauliflower",
+      "cuisineId": 1,
+      "cuisineSlug": "mediterranean",
+      "cuisineLabel": "MEDITERRANEAN",
+      "diet": "vegetarian",
+      "dietLabel": "VEGETARIAN",
+      "prepMinutes": 32,
+      "calories": 360,
+      "servings": 4,
+      "stars": 92,
+      "summary": "Caramelized cauliflower florets over whipped garlic yogurt with pomegranate and mint.",
+      "createdAt": "2026-11-09",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 10,
+      "title": "Thai Basil Turkey & Crisp Green Beans",
+      "cuisineId": 2,
+      "cuisineSlug": "asian",
+      "cuisineLabel": "ASIAN",
+      "diet": "high-protein",
+      "dietLabel": "HIGH PROTEIN",
+      "prepMinutes": 16,
+      "calories": 410,
+      "servings": 2,
+      "stars": 148,
+      "summary": "Wok-seared lean turkey with garlic, chilies, crisp string beans, and fragrant sweet basil.",
+      "createdAt": "2026-11-10",
+      "photo": "media/dish-asian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 36,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 11,
+      "title": "Pesto Zucchini Orzo & Toasted Pine Nuts",
+      "cuisineId": 3,
+      "cuisineSlug": "italian",
+      "cuisineLabel": "ITALIAN",
+      "diet": "vegetarian",
+      "dietLabel": "VEGETARIAN",
+      "prepMinutes": 19,
+      "calories": 440,
+      "servings": 3,
+      "stars": 98,
+      "summary": "Tender orzo tossed with basil pesto, seared zucchini ribbons, lemon, and aged parmesan.",
+      "createdAt": "2026-11-11",
+      "photo": "media/dish-italian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 12,
+      "title": "Salsa Verde Poached Eggs & Pinto Skillet",
+      "cuisineId": 4,
+      "cuisineSlug": "mexican",
+      "cuisineLabel": "MEXICAN",
+      "diet": "high-protein",
+      "dietLabel": "HIGH PROTEIN",
+      "prepMinutes": 17,
+      "calories": 395,
+      "servings": 4,
+      "stars": 110,
+      "summary": "Pasture eggs gently set in tangy tomatillo salsa with warm pinto beans and queso fresco.",
+      "createdAt": "2026-11-12",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 36,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 13,
+      "title": "Lemon Herb Baked Salmon & Quinoa (Pantry Prep)",
+      "cuisineId": 1,
+      "cuisineSlug": "mediterranean",
+      "cuisineLabel": "MEDITERRANEAN",
+      "diet": "vegetarian",
+      "dietLabel": "VEGETARIAN",
+      "prepMinutes": 28,
+      "calories": 475,
+      "servings": 2,
+      "stars": 125,
+      "summary": "Oven-roasted Atlantic salmon glazed with garlic, olive oil, and fresh dill over fluffy quinoa.",
+      "createdAt": "2026-11-13",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 14,
+      "title": "Sesame Ginger Tofu & Crisp Greens (Pantry Prep)",
+      "cuisineId": 2,
+      "cuisineSlug": "asian",
+      "cuisineLabel": "ASIAN",
+      "diet": "balanced",
+      "dietLabel": "BALANCED",
+      "prepMinutes": 21,
+      "calories": 405,
+      "servings": 3,
+      "stars": 94,
+      "summary": "Golden pan-seared tofu tossed in toasted sesame glaze with bok choy and jasmine rice.",
+      "createdAt": "2026-11-14",
+      "photo": "media/dish-asian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 15,
+      "title": "Roasted Tomato & Basil Ricotta Pasta (Pantry Prep)",
+      "cuisineId": 3,
+      "cuisineSlug": "italian",
+      "cuisineLabel": "ITALIAN",
+      "diet": "high-protein",
+      "dietLabel": "HIGH PROTEIN",
+      "prepMinutes": 33,
+      "calories": 525,
+      "servings": 4,
+      "stars": 165,
+      "summary": "Blistered cherry tomatoes, creamy whipped ricotta, and sweet basil folded into rigatoni.",
+      "createdAt": "2026-11-15",
+      "photo": "media/dish-italian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 36,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 16,
+      "title": "Charred Corn & Black Bean Lime Bowl (Pantry Prep)",
+      "cuisineId": 4,
+      "cuisineSlug": "mexican",
+      "cuisineLabel": "MEXICAN",
+      "diet": "balanced",
+      "dietLabel": "BALANCED",
+      "prepMinutes": 23,
+      "calories": 445,
+      "servings": 2,
+      "stars": 103,
+      "summary": "Smoky skillet corn, black beans, avocado crema, and pickled red onion over cilantro rice.",
+      "createdAt": "2026-11-16",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 17,
+      "title": "Garlic Zaatar Chickpea & Halloumi Skillet (Pantry Prep)",
+      "cuisineId": 1,
+      "cuisineSlug": "mediterranean",
+      "cuisineLabel": "MEDITERRANEAN",
+      "diet": "balanced",
+      "dietLabel": "BALANCED",
+      "prepMinutes": 25,
+      "calories": 460,
+      "servings": 3,
+      "stars": 83,
+      "summary": "Crisp seared halloumi cubes simmered with spiced chickpeas, spinach, and lemon zest.",
+      "createdAt": "2026-11-17",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 18,
+      "title": "Miso Glazed Cod & Edamame Rice (Pantry Prep)",
+      "cuisineId": 2,
+      "cuisineSlug": "asian",
+      "cuisineLabel": "ASIAN",
+      "diet": "vegetarian",
+      "dietLabel": "VEGETARIAN",
+      "prepMinutes": 27,
+      "calories": 430,
+      "servings": 4,
+      "stars": 138,
+      "summary": "Broiled white cod brushed with sweet white miso alongside steamed edamame and scallions.",
+      "createdAt": "2026-11-18",
+      "photo": "media/dish-asian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 19,
+      "title": "Tuscan White Bean & Rosemary Farro (Pantry Prep)",
+      "cuisineId": 3,
+      "cuisineSlug": "italian",
+      "cuisineLabel": "ITALIAN",
+      "diet": "high-protein",
+      "dietLabel": "HIGH PROTEIN",
+      "prepMinutes": 31,
+      "calories": 435,
+      "servings": 2,
+      "stars": 77,
+      "summary": "Nutty farro simmered with cannellini beans, sun-dried tomatoes, garlic, and baby kale.",
+      "createdAt": "2026-11-19",
+      "photo": "media/dish-italian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 36,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 20,
+      "title": "Chipotle Lime Chicken & Quinoa Fajitas (Pantry Prep)",
+      "cuisineId": 4,
+      "cuisineSlug": "mexican",
+      "cuisineLabel": "MEXICAN",
+      "diet": "vegetarian",
+      "dietLabel": "VEGETARIAN",
+      "prepMinutes": 29,
+      "calories": 500,
+      "servings": 3,
+      "stars": 157,
+      "summary": "Sheet-pan chipotle chicken strips with sweet bell peppers, lime juice, and warm quinoa.",
+      "createdAt": "2026-11-20",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 21,
+      "title": "Greek Yogurt Harissa Roasted Cauliflower (Pantry Prep)",
+      "cuisineId": 1,
+      "cuisineSlug": "mediterranean",
+      "cuisineLabel": "MEDITERRANEAN",
+      "diet": "balanced",
+      "dietLabel": "BALANCED",
+      "prepMinutes": 35,
+      "calories": 375,
+      "servings": 4,
+      "stars": 74,
+      "summary": "Caramelized cauliflower florets over whipped garlic yogurt with pomegranate and mint.",
+      "createdAt": "2026-11-21",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 22,
+      "title": "Thai Basil Turkey & Crisp Green Beans (Pantry Prep)",
+      "cuisineId": 2,
+      "cuisineSlug": "asian",
+      "cuisineLabel": "ASIAN",
+      "diet": "vegetarian",
+      "dietLabel": "VEGETARIAN",
+      "prepMinutes": 19,
+      "calories": 425,
+      "servings": 2,
+      "stars": 130,
+      "summary": "Wok-seared lean turkey with garlic, chilies, crisp string beans, and fragrant sweet basil.",
+      "createdAt": "2026-11-22",
+      "photo": "media/dish-asian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 23,
+      "title": "Pesto Zucchini Orzo & Toasted Pine Nuts (Pantry Prep)",
+      "cuisineId": 3,
+      "cuisineSlug": "italian",
+      "cuisineLabel": "ITALIAN",
+      "diet": "balanced",
+      "dietLabel": "BALANCED",
+      "prepMinutes": 22,
+      "calories": 455,
+      "servings": 3,
+      "stars": 95,
+      "summary": "Tender orzo tossed with basil pesto, seared zucchini ribbons, lemon, and aged parmesan.",
+      "createdAt": "2026-11-23",
+      "photo": "media/dish-italian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 24,
+      "title": "Salsa Verde Poached Eggs & Pinto Skillet (Pantry Prep)",
+      "cuisineId": 4,
+      "cuisineSlug": "mexican",
+      "cuisineLabel": "MEXICAN",
+      "diet": "vegetarian",
+      "dietLabel": "VEGETARIAN",
+      "prepMinutes": 20,
+      "calories": 410,
+      "servings": 4,
+      "stars": 107,
+      "summary": "Pasture eggs gently set in tangy tomatillo salsa with warm pinto beans and queso fresco.",
+      "createdAt": "2026-11-24",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 25,
+      "title": "Lemon Herb Baked Salmon & Quinoa (Chef Edition)",
+      "cuisineId": 1,
+      "cuisineSlug": "mediterranean",
+      "cuisineLabel": "MEDITERRANEAN",
+      "diet": "balanced",
+      "dietLabel": "BALANCED",
+      "prepMinutes": 31,
+      "calories": 490,
+      "servings": 2,
+      "stars": 122,
+      "summary": "Oven-roasted Atlantic salmon glazed with garlic, olive oil, and fresh dill over fluffy quinoa.",
+      "createdAt": "2026-11-25",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 26,
+      "title": "Sesame Ginger Tofu & Crisp Greens (Chef Edition)",
+      "cuisineId": 2,
+      "cuisineSlug": "asian",
+      "cuisineLabel": "ASIAN",
+      "diet": "high-protein",
+      "dietLabel": "HIGH PROTEIN",
+      "prepMinutes": 24,
+      "calories": 420,
+      "servings": 3,
+      "stars": 76,
+      "summary": "Golden pan-seared tofu tossed in toasted sesame glaze with bok choy and jasmine rice.",
+      "createdAt": "2026-11-01",
+      "photo": "media/dish-asian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 36,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 27,
+      "title": "Roasted Tomato & Basil Ricotta Pasta (Chef Edition)",
+      "cuisineId": 3,
+      "cuisineSlug": "italian",
+      "cuisineLabel": "ITALIAN",
+      "diet": "vegetarian",
+      "dietLabel": "VEGETARIAN",
+      "prepMinutes": 36,
+      "calories": 540,
+      "servings": 4,
+      "stars": 147,
+      "summary": "Blistered cherry tomatoes, creamy whipped ricotta, and sweet basil folded into rigatoni.",
+      "createdAt": "2026-11-02",
+      "photo": "media/dish-italian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 28,
+      "title": "Charred Corn & Black Bean Lime Bowl (Chef Edition)",
+      "cuisineId": 4,
+      "cuisineSlug": "mexican",
+      "cuisineLabel": "MEXICAN",
+      "diet": "high-protein",
+      "dietLabel": "HIGH PROTEIN",
+      "prepMinutes": 26,
+      "calories": 460,
+      "servings": 2,
+      "stars": 100,
+      "summary": "Smoky skillet corn, black beans, avocado crema, and pickled red onion over cilantro rice.",
+      "createdAt": "2026-11-03",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 36,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 29,
+      "title": "Garlic Zaatar Chickpea & Halloumi Skillet (Chef Edition)",
+      "cuisineId": 1,
+      "cuisineSlug": "mediterranean",
+      "cuisineLabel": "MEDITERRANEAN",
+      "diet": "high-protein",
+      "dietLabel": "HIGH PROTEIN",
+      "prepMinutes": 28,
+      "calories": 475,
+      "servings": 3,
+      "stars": 80,
+      "summary": "Crisp seared halloumi cubes simmered with spiced chickpeas, spinach, and lemon zest.",
+      "createdAt": "2026-11-04",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 36,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 30,
+      "title": "Miso Glazed Cod & Edamame Rice (Chef Edition)",
+      "cuisineId": 2,
+      "cuisineSlug": "asian",
+      "cuisineLabel": "ASIAN",
+      "diet": "balanced",
+      "dietLabel": "BALANCED",
+      "prepMinutes": 30,
+      "calories": 445,
+      "servings": 4,
+      "stars": 135,
+      "summary": "Broiled white cod brushed with sweet white miso alongside steamed edamame and scallions.",
+      "createdAt": "2026-11-05",
+      "photo": "media/dish-asian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 31,
+      "title": "Tuscan White Bean & Rosemary Farro (Chef Edition)",
+      "cuisineId": 3,
+      "cuisineSlug": "italian",
+      "cuisineLabel": "ITALIAN",
+      "diet": "vegetarian",
+      "dietLabel": "VEGETARIAN",
+      "prepMinutes": 34,
+      "calories": 450,
+      "servings": 2,
+      "stars": 59,
+      "summary": "Nutty farro simmered with cannellini beans, sun-dried tomatoes, garlic, and baby kale.",
+      "createdAt": "2026-11-06",
+      "photo": "media/dish-italian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 32,
+      "title": "Chipotle Lime Chicken & Quinoa Fajitas (Chef Edition)",
+      "cuisineId": 4,
+      "cuisineSlug": "mexican",
+      "cuisineLabel": "MEXICAN",
+      "diet": "balanced",
+      "dietLabel": "BALANCED",
+      "prepMinutes": 32,
+      "calories": 515,
+      "servings": 3,
+      "stars": 139,
+      "summary": "Sheet-pan chipotle chicken strips with sweet bell peppers, lime juice, and warm quinoa.",
+      "createdAt": "2026-11-07",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 33,
+      "title": "Greek Yogurt Harissa Roasted Cauliflower (Chef Edition)",
+      "cuisineId": 1,
+      "cuisineSlug": "mediterranean",
+      "cuisineLabel": "MEDITERRANEAN",
+      "diet": "high-protein",
+      "dietLabel": "HIGH PROTEIN",
+      "prepMinutes": 38,
+      "calories": 390,
+      "servings": 4,
+      "stars": 71,
+      "summary": "Caramelized cauliflower florets over whipped garlic yogurt with pomegranate and mint.",
+      "createdAt": "2026-11-08",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 36,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 34,
+      "title": "Thai Basil Turkey & Crisp Green Beans (Chef Edition)",
+      "cuisineId": 2,
+      "cuisineSlug": "asian",
+      "cuisineLabel": "ASIAN",
+      "diet": "balanced",
+      "dietLabel": "BALANCED",
+      "prepMinutes": 22,
+      "calories": 440,
+      "servings": 2,
+      "stars": 127,
+      "summary": "Wok-seared lean turkey with garlic, chilies, crisp string beans, and fragrant sweet basil.",
+      "createdAt": "2026-11-09",
+      "photo": "media/dish-asian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 35,
+      "title": "Pesto Zucchini Orzo & Toasted Pine Nuts (Chef Edition)",
+      "cuisineId": 3,
+      "cuisineSlug": "italian",
+      "cuisineLabel": "ITALIAN",
+      "diet": "high-protein",
+      "dietLabel": "HIGH PROTEIN",
+      "prepMinutes": 25,
+      "calories": 470,
+      "servings": 3,
+      "stars": 92,
+      "summary": "Tender orzo tossed with basil pesto, seared zucchini ribbons, lemon, and aged parmesan.",
+      "createdAt": "2026-11-10",
+      "photo": "media/dish-italian",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 36,
+        "carbs": 38,
+        "fats": 16
+      }
+    },
+    {
+      "id": 36,
+      "title": "Salsa Verde Poached Eggs & Pinto Skillet (Chef Edition)",
+      "cuisineId": 4,
+      "cuisineSlug": "mexican",
+      "cuisineLabel": "MEXICAN",
+      "diet": "balanced",
+      "dietLabel": "BALANCED",
+      "prepMinutes": 23,
+      "calories": 425,
+      "servings": 4,
+      "stars": 89,
+      "summary": "Pasture eggs gently set in tangy tomatillo salsa with warm pinto beans and queso fresco.",
+      "createdAt": "2026-11-11",
+      "photo": "media/dish-mediterranean",
+      "ingredients": [
+        "2 main protein or plant-based portions (320g total)",
+        "180g whole grain base (quinoa, farro, or jasmine rice)",
+        "2 tbsp cold-pressed olive or toasted sesame oil",
+        "Fresh citrus zest, minced garlic, and seasonal herbs",
+        "Flaky sea salt and freshly cracked black pepper"
+      ],
+      "steps": [
+        "Prep and rinse pantry grains and chop aromatics finely on a clean board.",
+        "Simmer the grain base in seasoned vegetable broth until tender and fluffy.",
+        "Whisk citrus juice, aromatics, and oil into a balanced finishing glaze.",
+        "Roast or sear the main protein and crisp vegetables until golden at the edges.",
+        "Fold fresh herbs through the warm bowl and serve immediately."
+      ],
+      "macros": {
+        "protein": 22,
+        "carbs": 38,
+        "fats": 16
+      }
+    }
+  ],
+  "tips": [
+    {
+      "id": 1,
+      "recipeId": 1,
+      "chef": "Chef Olena",
+      "note": "Rest the dish for 2 minutes with fresh lemon zest before serving to brighten aromatics."
+    },
+    {
+      "id": 2,
+      "recipeId": 2,
+      "chef": "Chef Olena",
+      "note": "Rest the dish for 2 minutes with fresh lemon zest before serving to brighten aromatics."
+    },
+    {
+      "id": 3,
+      "recipeId": 3,
+      "chef": "Chef Olena",
+      "note": "Rest the dish for 2 minutes with fresh lemon zest before serving to brighten aromatics."
+    },
+    {
+      "id": 4,
+      "recipeId": 4,
+      "chef": "Chef Olena",
+      "note": "Rest the dish for 2 minutes with fresh lemon zest before serving to brighten aromatics."
+    },
+    {
+      "id": 5,
+      "recipeId": 5,
+      "chef": "Chef Olena",
+      "note": "Rest the dish for 2 minutes with fresh lemon zest before serving to brighten aromatics."
+    },
+    {
+      "id": 6,
+      "recipeId": 6,
+      "chef": "Chef Olena",
+      "note": "Rest the dish for 2 minutes with fresh lemon zest before serving to brighten aromatics."
+    },
+    {
+      "id": 7,
+      "recipeId": 7,
+      "chef": "Chef Olena",
+      "note": "Rest the dish for 2 minutes with fresh lemon zest before serving to brighten aromatics."
+    },
+    {
+      "id": 8,
+      "recipeId": 8,
+      "chef": "Chef Olena",
+      "note": "Rest the dish for 2 minutes with fresh lemon zest before serving to brighten aromatics."
+    },
+    {
+      "id": 9,
+      "recipeId": 9,
+      "chef": "Chef Olena",
+      "note": "Rest the dish for 2 minutes with fresh lemon zest before serving to brighten aromatics."
+    },
+    {
+      "id": 10,
+      "recipeId": 10,
+      "chef": "Chef Olena",
+      "note": "Rest the dish for 2 minutes with fresh lemon zest before serving to brighten aromatics."
+    },
+    {
+      "id": 11,
+      "recipeId": 11,
+      "chef": "Chef Olena",
+      "note": "Rest the dish for 2 minutes with fresh lemon zest before serving to brighten aromatics."
+    },
+    {
+      "id": 12,
+      "recipeId": 12,
+      "chef": "Chef Olena",
+      "note": "Rest the dish for 2 minutes with fresh lemon zest before serving to brighten aromatics."
+    }
+  ],
+  "submissions": []
+}

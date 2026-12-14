@@ -1,0 +1,32 @@
+<footer class="site-foot">
+  <div class="site-foot__wrap">
+    <div class="site-foot__info">
+      <p class="site-foot__heading">ForkCraft &middot; AI-Powered Culinary &amp; Pantry Companion</p>
+      <p class="site-foot__note">&copy; 2026 ForkCraft Kitchen. Seasonal pantry recipes.</p>
+    </div>
+
+    <ul class="site-foot__menu">
+      <li><a class="site-foot__link" href="index.html">Home</a></li>
+      <li><a class="site-foot__link" href="recipes.html">Explore Recipes</a></li>
+      <li><a class="site-foot__link" href="recipe.html?id=1">Featured Dish</a></li>
+      <li><a class="site-foot__link" href="create.html">Submit Dish</a></li>
+    </ul>
+  </div>
+</footer>
+
+<nav class="mobile-tabs" aria-label="Mobile navigation">
+  <ul class="mobile-tabs__list">
+    <li class="mobile-tabs__slot">
+      <a class="mobile-tabs__tab" href="index.html" <%- activeNav === 'home' ? 'aria-current="page"' : '' %>>Home</a>
+    </li>
+    <li class="mobile-tabs__slot">
+      <a class="mobile-tabs__tab" href="recipes.html" <%- activeNav === 'recipes' ? 'aria-current="page"' : '' %>>Recipes</a>
+    </li>
+    <li class="mobile-tabs__slot">
+      <a class="mobile-tabs__tab" href="recipe.html?id=1" <%- activeNav === 'details' ? 'aria-current="page"' : '' %>>Details</a>
+    </li>
+    <li class="mobile-tabs__slot">
+      <a class="mobile-tabs__tab" href="create.html" <%- activeNav === 'create' ? 'aria-current="page"' : '' %>>Create</a>
+    </li>
+  </ul>
+</nav>

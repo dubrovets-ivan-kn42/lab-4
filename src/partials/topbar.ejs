@@ -1,0 +1,47 @@
+<header class="topbar">
+  <div class="topbar__wrap">
+    <a class="topbar__brand" href="index.html">
+      <span class="topbar__emblem" aria-hidden="true">F</span>
+      <span class="topbar__wordmark">ForkCraft</span>
+    </a>
+
+    <nav class="pill-nav" aria-label="Primary">
+      <ul class="pill-nav__list">
+        <li class="pill-nav__item">
+          <a
+            class="pill-nav__link"
+            href="index.html"
+            data-i18n="menu.home"
+            <%- activeNav === 'home' ? 'aria-current="page"' : '' %>
+          >Home</a>
+        </li>
+        <li class="pill-nav__item">
+          <a
+            class="pill-nav__link"
+            href="recipes.html"
+            data-i18n="menu.recipes"
+            <%- activeNav === 'recipes' ? 'aria-current="page"' : '' %>
+          >Recipes</a>
+        </li>
+        <li class="pill-nav__item">
+          <a
+            class="pill-nav__link"
+            href="recipe.html?id=1"
+            data-i18n="menu.details"
+            <%- activeNav === 'details' ? 'aria-current="page"' : '' %>
+          >Recipe Details</a>
+        </li>
+        <li class="pill-nav__item">
+          <a
+            class="pill-nav__link"
+            href="create.html"
+            data-i18n="menu.create"
+            <%- activeNav === 'create' ? 'aria-current="page"' : '' %>
+          >Create &amp; Favorites</a>
+        </li>
+      </ul>
+    </nav>
+
+    <a class="pill-btn pill-btn--primary topbar__cta" href="create.html" data-i18n="menu.studioBtn">AI Recipe Studio</a>
+  </div>
+</header>
