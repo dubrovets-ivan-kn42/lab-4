@@ -1,0 +1,211 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>ForkCraft - Smart Pantry & Recipe Finder</title><meta name=description content="Turn everyday fridge ingredients into nutrition-balanced recipes with prep times, macros, and step-by-step instructions."><link rel=preconnect href=https://fonts.googleapis.com><link rel=preconnect href=https://fonts.gstatic.com crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Outfit:wght@600;700&display=swap" rel=stylesheet><link href=css/styles.af3744bf.css rel=stylesheet></head><body>
+  <a class=skip-anchor href=#main>Skip to content</a>
+
+  <header class=topbar>
+  <div class=topbar__wrap>
+    <a class=topbar__brand href=index.html>
+      <span class=topbar__emblem aria-hidden=true>F</span>
+      <span class=topbar__wordmark>ForkCraft</span>
+    </a>
+
+    <nav class=pill-nav aria-label=Primary>
+      <ul class=pill-nav__list>
+        <li class=pill-nav__item>
+          <a class=pill-nav__link href=index.html data-i18n=menu.home aria-current=page>Home</a>
+        </li>
+        <li class=pill-nav__item>
+          <a class=pill-nav__link href=recipes.html data-i18n=menu.recipes>Recipes</a>
+        </li>
+        <li class=pill-nav__item>
+          <a class=pill-nav__link href="recipe.html?id=1" data-i18n=menu.details>Recipe Details</a>
+        </li>
+        <li class=pill-nav__item>
+          <a class=pill-nav__link href=create.html data-i18n=menu.create>Create & Favorites</a>
+        </li>
+      </ul>
+    </nav>
+
+    <a class="pill-btn pill-btn--primary topbar__cta" href=create.html data-i18n=menu.studioBtn>AI Recipe Studio</a>
+  </div>
+</header>
+
+
+  <main class=view-main id=main>
+    <section class=pantry-hero aria-labelledby=pantry-hero-title>
+      <div class=pantry-hero__wrap>
+        <div class=pantry-hero__sheet>
+          <p class="tag-pill tag-pill--warm" data-i18n=hero.eyebrow>AI-Generated Recipes · Zero Food Waste</p>
+          <h1 class=pantry-hero__title id=pantry-hero-title data-i18n=hero.heading>
+            Turn Everyday Pantry Ingredients Into Memorable Meals
+          </h1>
+          <p class=pantry-hero__lead data-i18n=hero.lead>
+            Enter ingredients in your fridge and discover nutrition-balanced dishes with exact prep times, macros, and step-by-step instructions.
+          </p>
+
+          <form class=pantry-hero__bar action=recipes.html method=get>
+            <div class="field-group pantry-hero__field">
+              <label class=field-group__label for=home-q data-i18n=hero.searchLabel>What is in your fridge?</label>
+              <input class=field-group__control id=home-q name=q type=search placeholder="e.g. salmon, lemon, quinoa, garlic..." data-i18n-placeholder=hero.searchPlaceholder>
+            </div>
+            <button class="pill-btn pill-btn--primary" type=submit data-i18n=hero.cta>Find Matching Recipes</button>
+          </form>
+
+          <ul class=pantry-hero__chips>
+            <li><a class=tag-pill href="recipes.html?cuisine=mediterranean">Mediterranean</a></li>
+            <li><a class=tag-pill href="recipes.html?diet=high-protein">High Protein</a></li>
+            <li><a class=tag-pill href="recipes.html?diet=vegetarian">Plant-Based</a></li>
+            <li><a class=tag-pill href="recipes.html?sort=prepMinutes:asc">Quick Dinners</a></li>
+          </ul>
+
+          <picture class=pantry-hero__art>
+            <source media="(min-width: 768px)" type=image/webp srcset=media/kitchen-wide.webp>
+            <source media="(min-width: 768px)" srcset=media/kitchen-wide.jpg>
+            <source type=image/webp srcset=media/kitchen-mobile.webp>
+            <img class=pantry-hero__img src=media/kitchen-mobile.jpg width=720 height=420 alt="Seasonal ingredients arranged alongside AI macro-balanced meal cards" loading=eager>
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class=showcase aria-labelledby=showcase-heading>
+      <div class=showcase__wrap>
+        <div class=showcase__head>
+          <h2 class=showcase__title id=showcase-heading>Trending Pantry Creations Today</h2>
+          <a class="pill-btn pill-btn--secondary" href=recipes.html>Browse All 36 Recipes</a>
+        </div>
+
+        <ul class=dish-grid data-home-dishes>
+          <li class=dish-grid__col>
+  <article class="dish-card is-entering" data-dish-id=1>
+    <div class=dish-card__media>
+      <picture>
+        <source type=image/webp srcset="media/dish-mediterranean-640.webp 640w,media/dish-mediterranean-1280.webp 1280w,media/dish-mediterranean-1920.webp 1920w" sizes="(min-width: 1280px) 380px,(min-width: 768px) 45vw,100vw">
+        <img class=dish-card__img src=media/dish-mediterranean-640.jpg srcset="media/dish-mediterranean-640.jpg 640w,media/dish-mediterranean-1280.jpg 1280w,media/dish-mediterranean-1920.jpg 1920w" sizes="(min-width: 1280px) 380px,(min-width: 768px) 45vw,100vw" width=640 height=360 alt loading=lazy>
+      </picture>
+      <span class="tag-pill dish-card__float">25 min · 460 kcal</span>
+    </div>
+
+    <div class=dish-card__body>
+      <p class=dish-card__eyebrow>MEDITERRANEAN · HIGH PROTEIN</p>
+
+      <h3 class=dish-card__title>
+        <a class=dish-card__link href="recipe.html?id=1">Lemon Herb Baked Salmon & Quinoa</a>
+      </h3>
+
+      <p class=dish-card__desc>Oven-roasted Atlantic salmon glazed with garlic, olive oil, and fresh dill over fluffy quinoa.</p>
+
+      <p class=dish-card__stamp>
+        Published <time datetime=2026-11-05>Nov 5, 2026</time>
+      </p>
+
+      <div class=dish-card__bar>
+        <button class=dish-card__star type=button data-action=star data-stars=128 aria-label="Mark Lemon Herb Baked Salmon & Quinoa as helpful">★ 128</button>
+        <a class="pill-btn pill-btn--secondary" href="recipe.html?id=1">Open Recipe</a>
+      </div>
+    </div>
+  </article>
+</li>
+
+          <li class=dish-grid__col>
+  <article class="dish-card is-entering" data-dish-id=2>
+    <div class=dish-card__media>
+      <picture>
+        <source type=image/webp srcset="media/dish-asian-640.webp 640w,media/dish-asian-1280.webp 1280w,media/dish-asian-1920.webp 1920w" sizes="(min-width: 1280px) 380px,(min-width: 768px) 45vw,100vw">
+        <img class=dish-card__img src=media/dish-asian-640.jpg srcset="media/dish-asian-640.jpg 640w,media/dish-asian-1280.jpg 1280w,media/dish-asian-1920.jpg 1920w" sizes="(min-width: 1280px) 380px,(min-width: 768px) 45vw,100vw" width=640 height=360 alt loading=lazy>
+      </picture>
+      <span class="tag-pill dish-card__float">18 min · 390 kcal</span>
+    </div>
+
+    <div class=dish-card__body>
+      <p class=dish-card__eyebrow>ASIAN · VEGETARIAN</p>
+
+      <h3 class=dish-card__title>
+        <a class=dish-card__link href="recipe.html?id=2">Sesame Ginger Tofu & Crisp Greens</a>
+      </h3>
+
+      <p class=dish-card__desc>Golden pan-seared tofu tossed in toasted sesame glaze with bok choy and jasmine rice.</p>
+
+      <p class=dish-card__stamp>
+        Published <time datetime=2026-11-07>Nov 7, 2026</time>
+      </p>
+
+      <div class=dish-card__bar>
+        <button class=dish-card__star type=button data-action=star data-stars=94 aria-label="Mark Sesame Ginger Tofu & Crisp Greens as helpful">★ 94</button>
+        <a class="pill-btn pill-btn--secondary" href="recipe.html?id=2">Open Recipe</a>
+      </div>
+    </div>
+  </article>
+</li>
+
+          <li class=dish-grid__col>
+  <article class="dish-card is-entering" data-dish-id=3>
+    <div class=dish-card__media>
+      <picture>
+        <source type=image/webp srcset="media/dish-italian-640.webp 640w,media/dish-italian-1280.webp 1280w,media/dish-italian-1920.webp 1920w" sizes="(min-width: 1280px) 380px,(min-width: 768px) 45vw,100vw">
+        <img class=dish-card__img src=media/dish-italian-640.jpg srcset="media/dish-italian-640.jpg 640w,media/dish-italian-1280.jpg 1280w,media/dish-italian-1920.jpg 1920w" sizes="(min-width: 1280px) 380px,(min-width: 768px) 45vw,100vw" width=640 height=360 alt loading=lazy>
+      </picture>
+      <span class="tag-pill dish-card__float">30 min · 510 kcal</span>
+    </div>
+
+    <div class=dish-card__body>
+      <p class=dish-card__eyebrow>ITALIAN · BALANCED</p>
+
+      <h3 class=dish-card__title>
+        <a class=dish-card__link href="recipe.html?id=3">Roasted Tomato & Basil Ricotta Pasta</a>
+      </h3>
+
+      <p class=dish-card__desc>Blistered cherry tomatoes, creamy whipped ricotta, and sweet basil folded into rigatoni.</p>
+
+      <p class=dish-card__stamp>
+        Published <time datetime=2026-11-09>Nov 9, 2026</time>
+      </p>
+
+      <div class=dish-card__bar>
+        <button class=dish-card__star type=button data-action=star data-stars=162 aria-label="Mark Roasted Tomato & Basil Ricotta Pasta as helpful">★ 162</button>
+        <a class="pill-btn pill-btn--secondary" href="recipe.html?id=3">Open Recipe</a>
+      </div>
+    </div>
+  </article>
+</li>
+
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class=site-foot>
+  <div class=site-foot__wrap>
+    <div class=site-foot__info>
+      <p class=site-foot__heading>ForkCraft · AI-Powered Culinary & Pantry Companion</p>
+      <p class=site-foot__note>© 2026 ForkCraft Kitchen. Seasonal pantry recipes.</p>
+    </div>
+
+    <ul class=site-foot__menu>
+      <li><a class=site-foot__link href=index.html>Home</a></li>
+      <li><a class=site-foot__link href=recipes.html>Explore Recipes</a></li>
+      <li><a class=site-foot__link href="recipe.html?id=1">Featured Dish</a></li>
+      <li><a class=site-foot__link href=create.html>Submit Dish</a></li>
+    </ul>
+  </div>
+</footer>
+
+<nav class=mobile-tabs aria-label="Mobile navigation">
+  <ul class=mobile-tabs__list>
+    <li class=mobile-tabs__slot>
+      <a class=mobile-tabs__tab href=index.html aria-current=page>Home</a>
+    </li>
+    <li class=mobile-tabs__slot>
+      <a class=mobile-tabs__tab href=recipes.html>Recipes</a>
+    </li>
+    <li class=mobile-tabs__slot>
+      <a class=mobile-tabs__tab href="recipe.html?id=1">Details</a>
+    </li>
+    <li class=mobile-tabs__slot>
+      <a class=mobile-tabs__tab href=create.html>Create</a>
+    </li>
+  </ul>
+</nav>
+
+<script defer src=js/bundle.9bf2257d.js></script>
+
+</body></html>
